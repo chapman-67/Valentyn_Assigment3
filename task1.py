@@ -21,3 +21,16 @@ if "year" in book_profile:
     print("Рік видання:", book_profile["year"])
 else:
     print("Рік видання невідомий")
+
+#Творче доповнення
+book_profile["genre"] = "Навчальна література"
+book_profile["pages"] = "320"
+book_profile["available"] = True
+
+print("Жанр:", book_profile.get("genre", "не вказано"))
+print("Мова оригіналу:", book_profile.get("language", "не вказано"))
+
+if book_profile["available"]:
+    print(f'Книгу "{title}" можна взяти в бібліотеці.')
+else:
+    print(f'Книги "{title}" зараз немає в наявності.')
