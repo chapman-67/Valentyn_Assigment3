@@ -33,3 +33,10 @@ marketing_stats = get_department_stats(employees, "Marketing")
 
 print(json.dumps(it_stats, ensure_ascii=False, indent=4))
 print(json.dumps(marketing_stats, ensure_ascii=False, indent=4))
+
+#Творче доповнення
+
+total_payroll = 0
+for employee in employees:
+    total_payroll += employee["salary"]
+print("Загальний фонд зарплат компанії:", total_payroll, "грн")
