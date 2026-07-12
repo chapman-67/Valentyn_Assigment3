@@ -1,3 +1,5 @@
+import json
+
 employees = [
       {"name": "Олена", "department": "Marketing", "salary": 25000},
       {"name": "Ігор", "department": "IT", "salary": 55000},
@@ -25,5 +27,9 @@ def get_department_stats(employee_list, target_dept):
         "top_earner": top_earner["name"],
         "count": len(dept_employees)
     }
-print(get_department_stats(employees, "IT"))
-print(get_department_stats(employees, "Marketing"))
+
+it_stats = get_department_stats(employees, "IT")
+marketing_stats = get_department_stats(employees, "Marketing")
+
+print(json.dumps(it_stats, ensure_ascii=False, indent=4))
+print(json.dumps(marketing_stats, ensure_ascii=False, indent=4))
