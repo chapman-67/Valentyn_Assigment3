@@ -15,3 +15,23 @@ for student in exam_results:
 
 for student in exam_results:
     print(student)
+
+#Творче доповнення
+
+for student in exam_results:
+    score = student["score"]
+    if score >= 90:
+        student["grade"] = "A"
+    elif score >= 75:
+        student["grade"] = "B"
+    elif score >= 60:
+        student["grade"] = "C"
+    elif score >= 50:
+        student["grade"] = "D"
+    else:
+        student["grade"] = "F"
+
+print("\nРезультати з оцінками:")
+for student in exam_results:
+    status = "склав" if student["passed"] else "не склав"
+    print(f'{student['student_name']}: {student["score"]} балів, оцінка {student["grade"]} ({status})')
